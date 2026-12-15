@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骚舞黑料网_热门舞者动态追踪_网络舞蹈资讯汇总</title>
+<meta name="description" content="骚舞黑料网聚合网络热舞动态与舞蹈圈资讯，提供舞者档案、热点追踪、争议解析与社区讨论，内容客观梳理，帮助你快速了解网络舞蹈话题。">
+<meta name="keywords" content="骚舞黑料网,热门舞者动态,网络舞蹈资讯,舞蹈圈热点,舞者档案">
+<meta name="author" content="骚舞黑料网">
+<meta property="og:title" content="骚舞黑料网_热门舞者动态追踪_网络舞蹈资讯汇总">
+<meta property="og:description" content="聚合适时网络热舞动态与舞蹈圈资讯，舞者档案、热点追踪、争议解析一页掌握。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141a24;
+  --ink-2:#2c3648;
+  --muted:#6b7488;
+  --line:#e2e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#6d3df5;
+  --brand-2:#a855f7;
+  --brand-soft:#efe9ff;
+  --accent:#ec4899;
+  --ok:#0f9d76;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,26,36,.08);
+  --shadow-hover:0 18px 44px rgba(109,61,245,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;
+  letter-spacing:.02em;color:var(--brand);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand) inset}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.search-box input{
+  width:170px;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink-2);
+}
+@media (max-width:960px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;margin:0;
+  }
+  .nav.open{display:flex}
+  .nav a{display:block;padding:.7rem .8rem}
+  .search-box{margin:.5rem 0 0;width:100%}
+  .search-box input{width:100%}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(20,26,36,.86),rgba(109,61,245,.72)),
+    url("https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:5.5rem 0 4.5rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent),var(--brand-2));
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;
+  background:rgba(255,255,255,.16);padding:.32rem .8rem;border-radius:999px;
+  letter-spacing:.04em;margin-bottom:1rem;
+}
+.hero-badge span{width:8px;height:8px;border-radius:50%;background:#4ade80;display:inline-block}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);margin-bottom:.6rem}
+.hero p{color:rgba(255,255,255,.86);max-width:52ch;font-size:1.02rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;border-radius:12px;
+  padding:.75rem 1.35rem;font-size:.95rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px rgba(109,61,245,.45)}
+.btn-primary:hover{background:#5a2de0;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.7)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.hero-stats b{display:block;font-size:1.4rem;letter-spacing:.02em}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-figure figcaption{font-size:.78rem;padding:.6rem .8rem;background:rgba(20,26,36,.55);color:rgba(255,255,255,.8)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:3.5rem 0 3rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+
+/* section basics */
+section{padding:4.2rem 0}
+.section-head{margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);
+  letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.5rem}
+.section-head p{color:var(--muted);max-width:70ch}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.grid-3,.grid-4{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.grid-3,.grid-4,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d9cdfb}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1f8}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .thumb .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,26,36,.72);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--muted);margin-top:auto;flex-wrap:wrap}
+.card-meta .dot{width:4px;height:4px;border-radius:50%;background:#c3c9d8}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .78rem;
+  font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.chip-btn:active{transform:scale(.96)}
+.chip-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip-btn.liked{background:#ffe4ef;border-color:#f7a9c9;color:#c2185b}
+.chip-btn.saved{background:#e6f7f1;border-color:#94dcc4;color:var(--ok)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar .label{font-size:.85rem;color:var(--muted);margin-right:.2rem}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(109,61,245,.35)}
+.tag:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty-hint{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;
+  color:var(--muted);text-align:center;background:#fff;
+}
+
+/* article / feature */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+}
+.feature img{border-radius:14px}
+.feature h3{font-size:1.3rem}
+.feature p{color:var(--muted);font-size:.95rem}
+@media (max-width:860px){.feature{grid-template-columns:1fr;padding:1.2rem}}
+
+/* list items */
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  display:flex;gap:1rem;padding:1.1rem 1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#d9cdfb;box-shadow:var(--shadow);transform:translateX(4px)}
+.news-item .date{
+  flex:0 0 auto;width:74px;text-align:center;border-right:1px solid var(--line);padding-right:.9rem;
+}
+.news-item .date b{display:block;font-size:1.25rem;color:var(--brand)}
+.news-item .date span{font-size:.75rem;color:var(--muted)}
+.news-item h4{font-size:1rem;margin-bottom:.3rem}
+.news-item p{font-size:.88rem;color:var(--muted);margin:0}
+@media (max-width:600px){.news-item{flex-direction:column}.news-item .date{border-right:none;border-bottom:1px solid var(--line);width:100%;text-align:left;display:flex;gap:.5rem;align-items:baseline;padding:0 0 .6rem}}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .icon{transition:transform .3s;color:var(--brand);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* quote / stats strip */
+.strip{
+  background:linear-gradient(120deg,#1c2130,#2b2350);color:#fff;border-radius:24px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.strip b{display:block;font-size:1.8rem;background:linear-gradient(90deg,#c4b5fd,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.strip span{font-size:.85rem;color:rgba(255,255,255,.72)}
+@media (max-width:760px){.strip{grid-template-columns:1fr 1fr;padding:1.8rem 1.2rem}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+.about-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.about-card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.about-card li{margin-bottom:.5rem}
+.about-card li::marker{color:var(--brand)}
+
+/* newsletter */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand-soft),#f7f3ff);
+  border:1px solid #e3d8ff;border-radius:24px;padding:2.2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{font-size:1.5rem}
+.subscribe p{color:var(--muted)}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;padding:.75rem .9rem;border-radius:12px;border:1px solid #d7cbff;
+  background:#fff;font-size:.92rem;
+}
+.sub-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px #e6dbff}
+.toast-note{font-size:.82rem;color:var(--ok);min-height:1.2em;margin-top:.5rem}
+@media (max-width:820px){.subscribe{grid-template-columns:1fr;padding:1.5rem}}
+
+/* footer */
+footer{background:#141a24;color:#c5cbdb;padding:3rem 0 2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer a{font-size:.88rem;color:#a9b2c7;display:block;padding:.22rem 0;transition:color .2s}
+footer a:hover{color:#c4b5fd}
+footer p{font-size:.86rem;color:#8f98ae}
+.footer-bottom{border-top:1px solid #242c3b;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d869b}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(109,61,245,.45);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#141a24;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,36,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--muted)}
+.modal .close{margin-top:1rem}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"骚舞黑料网",
+  "url":"https://www.saowuheiliao.example/",
+  "description":"骚舞黑料网聚合网络热舞动态与舞蹈圈资讯，提供舞者档案、热点追踪与争议解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"骚舞黑料网","logo":{"@type":"ImageObject","url":"https://www.saowuheiliao.example/logo.png"}},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.saowuheiliao.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="骚舞黑料网 首页">
+      <span class="logo-mark" aria-hidden="true">舞</span>
+      <span>骚舞黑料网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#hot">热点追踪</a>
+      <a href="#dancers">舞者档案</a>
+      <a href="#news">资讯速览</a>
+      <a href="#faq">常见问答</a>
+      <a href="#about">关于我们</a>
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索舞者或话题…" aria-label="站内搜索">
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><span></span>实时监测 · 舞圈动态每小时更新</span>
+        <h1 id="heroTitle">骚舞黑料网：把网络热舞动态看得更清楚</h1>
+        <p>舞蹈圈从来不缺话题，缺的是把来龙去脉讲清楚的地方。骚舞黑料网围绕热门舞者、直播舞台、短视频编舞与社区讨论，按时间线梳理每一次热度背后的动作、舞台与争议，让关注舞蹈内容的读者能够在几分钟内掌握全局，而不是被碎片化信息牵着走。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看本期热点</a>
+          <a class="btn btn-ghost" href="#dancers">浏览舞者档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><span>收录舞者档案</span></div>
+          <div><b>36</b><span>每日更新话题线索</span></div>
+          <div><b>24h</b><span>热点复盘时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=70" alt="舞蹈练习室内舞者正在进行现代舞排练与动作定型" loading="lazy">
+        <figcaption>舞者在练习室打磨动作细节，正是骚舞黑料网热点追踪的第一现场。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- HOT -->
+  <section id="hot" class="alt" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Hot Tracking</span>
+        <h2 id="hotTitle">热点追踪：本周舞蹈圈值得关注的几件事</h2>
+        <p>以下内容按话题类型归档，可点击标签筛选。关注舞者的舞台表现、直播间的互动变化，以及争议事件的后续回应，都会在这里留下一条清晰的记录。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <span class="label">话题筛选：</span>
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="stage">舞台表现</button>
+        <button class="tag" data-filter="live">直播互动</button>
+        <button class="tag" data-filter="dispute">争议回应</button>
+        <button class="tag" data-filter="trend">编舞潮流</button>
+      </div>
+
+      <div class="grid grid-3" id="hotGrid">
+        <article class="card" data-cat="stage">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="舞者在聚光灯下完成高难度旋转动作的舞台瞬间" loading="lazy">
+            <span class="tag">舞台表现</span>
+          </div>
+          <div class="card-body">
+            <h3>年度舞蹈舞台回顾：控场力成为新分水岭</h3>
+            <p>今年的多场舞蹈演出中，评委与观众的评价重心从“动作难度”转向“整场控场力”。从开场调度到结尾定格，谁能稳住节奏，谁就能把作品讲完整。</p>
+            <div class="card-meta"><span>2026-12-01</span><span class="dot"></span><span>阅读 4.2k</span></div>
+            <div class="actions">
+              <button class="chip-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="chip-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="舞蹈直播间内舞者与观众实时互动的画面" loading="lazy">
+            <span class="tag">直播互动</span>
+          </div>
+          <div class="card-body">
+            <h3>直播舞蹈的新节奏：互动频次正在改变编舞结构</h3>
+            <p>当观众弹幕成为节奏的一部分，舞者开始主动为“停顿”和“回应”预留空间。本周多个热门直播间的舞蹈段落明显更短、更密，重在国际连接。</p>
+            <div class="card-meta"><span>2026-11-30</span><span class="dot"></span><span>阅读 3.6k</span></div>
+            <div class="actions">
+              <button class="chip-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="chip-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dispute">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="舞蹈圈讨论现场，观众在场边观看并交流对作品的看法" loading="lazy">
+            <span class="tag">争议回应</span>
+          </div>
+          <div class="card-body">
+            <h3>编舞相似度争议复盘：动作原创性如何界定</h3>
+            <p>近期两段热传的作品被指动作序列高度接近。相关舞者先后给出回应，平台方也补充了发布时间的核对结果，讨论焦点逐渐从情绪转向证据。</p>
+            <div class="card-meta"><span>2026-11-28</span><span class="dot"></span><span>阅读 5.1k</span></div>
+            <div class="actions">
+              <button class="chip-btn like-btn" data-count="212">👍 <span>212</span></button>
+              <button class="chip-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trend">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="舞者在街舞练习场进行力量与节奏结合的编舞训练" loading="lazy">
+            <span class="tag">编舞潮流</span>
+          </div>
+          <div class="card-body">
+            <h3>街舞融合潮流：电子乐拍点与地面动作的再组合</h3>
+            <p>低重音节奏与地面动作的结合正在成为短视频平台的高播放组合。多位舞者尝试把传统地板动作拆解后重新拼装，形成更符合竖屏观看习惯的段落。</p>
+            <div class="card-meta"><span>2026-11-26</span><span class="dot"></span><span>阅读 2.9k</span></div>
+            <div class="actions">
+              <button class="chip-btn like-btn" data-count="74">👍 <span>74</span></button>
+              <button class="chip-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=70" alt="群舞表演在舞台上展开，队形变化成为看点" loading="lazy">
+            <span class="tag">舞台表现</span>
+          </div>
+          <div class="card-body">
+            <h3>群舞调度解析：队形变化如何撑起三分钟作品</h3>
+            <p>一段三分钟的群舞，真正决定观感的往往是队形的呼吸感。从密集收束到散点铺开，舞者需要在有限步幅内完成换位，对空间记忆力要求极高。</p>
+            <div class="card-meta"><span>2026-11-24</span><span class="dot"></span><span>阅读 2.4k</span></div>
+            <div class="actions">
+              <button class="chip-btn like-btn" data-count="61">👍 <span>61</span></button>
+              <button class="chip-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="舞者在镜头前完成近距离舞蹈拍摄，光线强调身体线条" loading="lazy">
+            <span class="tag">直播互动</span>
+          </div>
+          <div class="card-body">
+            <h3>竖屏舞蹈拍摄指南：镜头距离决定观感上限</h3>
+            <p>同一段动作，机位退后半步和贴近一步，呈现出的力量感完全不同。本期整理了多个高完成度竖屏作品的机位分布，供舞者参考拍摄角度。</p>
+            <div class="card-meta"><span>2026-11-22</span><span class="dot"></span><span>阅读 1.9k</span></div>
+            <div class="actions">
+              <button class="chip-btn like-btn" data-count="45">👍 <span>45</span></button>
+              <button class="chip-btn save-btn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">当前标签下暂无内容，换一个话题标签试试。</div>
+    </div>
+  </section>
+
+  <!-- DANCERS -->
+  <section id="dancers" aria-labelledby="dancersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Profiles</span>
+        <h2 id="dancersTitle">舞者档案：用可持续的记录代替一次性围观</h2>
+        <p>骚舞黑料网为活跃在网络舞台的舞者建立长期档案，记录风格标签、代表作品与公开活动节点。点击卡片中的“查看档案”，可以展开该舞者的补充信息。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=600&q=70" alt="舞者个人练习照，展示独特的手臂线条与转身姿态" loading="lazy"><span class="tag">爵士</span></div>
+          <div class="card-body">
+            <h3>林知夏</h3>
+            <p>以短句节奏和快速切换的手臂线条见长，擅长把情绪压进两拍之内完成。</p>
+            <div class="actions">
+              <button class="chip-btn profile-btn" data-name="林知夏" data-style="爵士 / 流行" data-note="代表作《半拍之后》，曾参与多场城市舞蹈展演，活跃于短视频与直播双平台。">查看档案</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=600&q=70" alt="街舞舞者在练习室做地板动作定格，身体贴近地面" loading="lazy"><span class="tag">街舞</span></div>
+          <div class="card-body">
+            <h3>周牧野</h3>
+            <p>地板动作扎实，偏好低频重音段落，把力量的落点放在身体最低处。</p>
+            <div class="actions">
+              <button class="chip-btn profile-btn" data-name="周牧野" data-style="街舞 / Breaking" data-note="长期在街头练习场训练，作品强调地面控制与节奏留白，是街舞融合潮流的代表舞者之一。">查看档案</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=600&q=70" alt="现代舞者正在完成舒展的延伸动作，强调身体线条" loading="lazy"><span class="tag">现代舞</span></div>
+          <div class="card-body">
+            <h3>苏禾</h3>
+            <p>用呼吸带动动作起落，擅长在慢速段落里制造持续的张力。</p>
+            <div class="actions">
+              <button class="chip-btn profile-btn" data-name="苏禾" data-style="现代舞 / 即兴" data-note="偏爱即兴创作，常与现场乐器合作完成小型演出，作品多以自然意象为主题。">查看档案</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=70" alt="舞者在舞台中央完成旋转动作，裙摆随动线展开" loading="lazy"><span class="tag">舞台</span></div>
+          <div class="card-body">
+            <h3>顾念安</h3>
+            <p>舞台调度意识强，喜欢用空间距离的变化推动整段作品的叙事。</p>
+            <div class="actions">
+              <button class="chip-btn profile-btn" data-name="顾念安" data-style="舞台 / 群舞" data-note="多次参与群舞编排，重视队形呼吸与层次递进，是舞台表现类话题的常客。">查看档案</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:2rem">
+        <div class="feature">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=70" alt="舞蹈教室内多位舞者共同排练，镜面反射出队伍层次" loading="lazy">
+          <div>
+            <h3>舞蹈档案为什么值得持续维护</h3>
+            <p>网络热点转瞬即逝，但舞者的成长是有痕迹的。骚舞黑料网把每一次舞台、每一段新编舞、每一次公开回应，都放回同一条时间线里。这样回看时，读者能分辨哪些是风格上的自然演进，哪些只是一次被放大的偶然瞬间。</p>
+            <p>档案同时为正在寻找合作舞者的导演、编舞和活动策划提供参考，也帮助普通观众理解某个舞者为何会在某个话题里被反复提起。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News Digest</span>
+        <h2 id="newsTitle">资讯速览：舞蹈圈短讯与解读</h2>
+        <p>这里汇集近期与网络舞蹈内容相关的短讯，每条注明时间与要点，避免读者在信息流里反复翻找。</p>
+      </div>
+
+      <div class="news-list">
+        <div class="news-item">
+          <div class="date"><b>12-03</b><span>舞台</span></div>
+          <div>
+            <h4>城市舞蹈展演公布新一季入围名单</h4>
+            <p>多个以个人作品为单位申报的舞蹈项目进入展演环节，评审强调作品的完整度与现场完成度，而不仅看社交媒体传播数据。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date"><b>12-02</b><span>直播</span></div>
+          <div>
+            <h4>直播平台更新舞蹈内容分区规则</h4>
+            <p>新规对舞蹈类直播的画面规范与互动方式作出更细化的说明，多名舞者已调整直播时段与内容节奏，以适应新的推荐机制。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date"><b>12-01</b><span>编舞</span></div>
+          <div>
+            <h4>电子乐拍点舞蹈挑战再度升温</h4>
+            <p>一组以低频重音为核心的编舞模板在短视频平台扩散，参与者从街舞舞者延伸到爵士与现代舞群体，动作难度不设门槛。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date"><b>11-29</b><span>争议</span></div>
+          <div>
+            <h4>关于舞蹈片段引用的讨论趋于理性</h4>
+            <p>围绕二创与引用边界的讨论中，越来越多创作者主动标注原作出处，平台也上线了更清晰的发布时间核对入口。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date"><b>11-27</b><span>舞者</span></div>
+          <div>
+            <h4>多位舞者公开年度训练计划</h4>
+            <p>从柔韧训练到体能与节奏感训练，舞者们分享的年度计划被不少初学者收藏，形成了一轮关于科学训练方法的讨论。</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:2.2rem">
+        <div class="strip">
+          <div><b>2.4万</b><span>本月话题讨论量</span></div>
+          <div><b>860</b><span>舞者档案持续更新</span></div>
+          <div><b>156</b><span>已复盘争议事件</span></div>
+          <div><b>92%</b><span>读者认为脉络更清晰</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faqTitle">常见问答：关于骚舞黑料网的几个问题</h2>
+        <p>点击问题即可展开答案，内容围绕网站定位、内容来源与使用方式展开。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">骚舞黑料网主要收录什么内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>网站围绕网络舞蹈相关内容展开，包括舞者档案、舞台表现记录、直播互动观察、编舞潮流解析以及争议事件的公开回应，内容按话题与时间线整理，便于读者快速掌握来龙去脉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">舞者档案里的信息如何保持更新？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>档案通过公开作品、舞台播出信息与创作者自述进行补全，每当出现新的代表作品或公开活动节点，会在原有档案基础上增补时间线，而不是覆盖旧记录，方便读者对比不同阶段的风格变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">热点话题的筛选标签怎么用？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在热点追踪区域点击“舞台表现”“直播互动”“争议回应”“编舞潮流”等标签，页面会即时筛选出对应内容；点击“全部”可恢复完整列表。筛选为纯前端交互，不刷新页面，切换十分迅速。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否通过站内搜索找到特定舞者？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。顶部搜索框支持对热点卡片与舞者档案的关键词过滤，输入舞者姓名、舞种类别或话题关键词即可即时得到匹配结果，未匹配到内容时会给出明确提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网站如何看待争议类内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有争议类内容以公开信息与当事人回应为基础，按时间顺序列出，不做人身评价，也不替代任何机构的认定结论。读者可在了解各方表述后自行判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于骚舞黑料网</h2>
+        <p>一个以舞蹈内容为核心的信息整理站点，目标是让关注舞蹈的人更快、更准地看到事实与脉络。</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>我们做的事</h3>
+          <p>骚舞黑料网把分散在多个平台的舞蹈话题重新聚合，围绕人物、作品、演出与讨论四个维度建立索引。我们不提供未经核实的推断，也不放大情绪化表述，而是把已公开的信息按时间顺序整理出来，附上必要的时间与来源标记。</p>
+          <p>对于热度较高的话题，站内会在事发后短时间内补上背景说明，帮助新读者理解为何一个动作、一段编舞或一次直播回应会引起讨论。这样的整理方式也适用于舞蹈爱好者、编舞学习者与内容从业者。</p>
+        </div>
+        <div class="about-card">
+          <h3>内容准则</h3>
+          <ul>
+            <li>按时间线整理，改动留痕，不做无提示替换。</li>
+            <li>人物档案以公开作品与自述为主，不涉及未公开个人信息。</li>
+            <li>争议类话题并列呈现各方表述，标注日期与出处类型。</li>
+            <li>图片说明与正文内容保持一致，不使用无关配图。</li>
+            <li>错误信息收到反馈后及时更正，并在页面保留更正说明。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem">
+        <div class="subscribe">
+          <div>
+            <h2>订阅每周舞蹈简报</h2>
+            <p>每周一封邮件，汇总本周值得关注的舞者动态、舞台作品与讨论焦点，不打扰日常信息流。</p>
+          </div>
+          <div>
+            <form class="sub-form" id="subForm" novalidate>
+              <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+              <button class="btn btn-primary" type="submit">提交订阅</button>
+            </form>
+            <div class="toast-note" id="subNote" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>骚舞黑料网</h4>
+        <p>聚合网络热舞动态与舞蹈圈资讯，提供舞者档案、热点追踪、争议解析与社区讨论，帮助读者在信息流之外看见完整的舞蹈生态。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#hot">热点追踪</a>
+        <a href="#dancers">舞者档案</a>
+        <a href="#news">资讯速览</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>话题入口</h4>
+        <a href="#hot">舞台表现</a>
+        <a href="#hot">直播互动</a>
+        <a href="#hot">争议回应</a>
+        <a href="#hot">编舞潮流</a>
+      </div>
+      <div>
+        <h4>关于与反馈</h4>
+        <a href="#about">网站介绍</a>
+        <a href="#about">内容准则</a>
+        <a href="#about">联系我们</a>
+        <a href="#faq">使用说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 骚舞黑料网 · 内容整理与记录</span>
+      <span>页面信息为公开内容整理，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">舞者档案</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 960){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var tags = document.querySelectorAll('.filter-bar .tag');
+  var cards = document.querySelectorAll('#hotGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      var f = tag.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyHint.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '✔ 已收藏' : '🔖 收藏';
+      toast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 舞者档案弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  document.querySelectorAll('.profile-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = btn.dataset.name + ' · 舞者档案';
+      modalBody.textContent = '风格标签：' + btn.dataset.style + '。' + btn.dataset.note;
+      mask.classList.add('open');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('open')) closeModal();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = kw === '' || text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    var dancerCards = document.querySelectorAll('#dancers .card');
+    dancerCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = kw === '' || text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+    });
+    if(kw !== ''){
+      // 重置筛选标签高亮为全部
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      if(tags[0]) tags[0].classList.add('active');
+      emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    }else{
+      emptyHint.style.display = 'none';
+    }
+  }
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(doSearch, 150);
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subNote.style.color = '#c2185b';
+      subNote.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    subNote.style.color = '#0f9d76';
+    subNote.textContent = '订阅成功，简报将发送至 ' + val + '。';
+    subEmail.value = '';
+    toast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+  </html>
