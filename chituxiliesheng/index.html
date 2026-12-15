@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赤兔系列生操_赤兔系列生操动作讲解_赤兔系列生操训练指南</title>
+<meta name="description" content="赤兔系列生操是面向大众的活力操练体系，涵盖热身、力量、协调与放松四大模块，提供动作讲解、训练计划与常见问题解答，帮助零基础人群在家安全高效练习。">
+<meta name="keywords" content="赤兔系列生操,生操动作讲解,赤兔操训练指南,居家操练,体能与协调训练">
+<meta name="author" content="赤兔系列生操教研中心">
+<meta property="og:title" content="赤兔系列生操_赤兔系列生操动作讲解_赤兔系列生操训练指南">
+<meta property="og:description" content="赤兔系列生操是一套系统化的活力操练课程，分模块讲解动作要领，附训练计划与答疑，适合零基础人群居家练习。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#d4392a;
+  --brand-dark:#a52a1e;
+  --brand-soft:#ffe9e5;
+  --ink:#1d2530;
+  --ink-soft:#4a5566;
+  --line:#e3e7ee;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#1f7a63;
+  --accent-soft:#e3f4ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,37,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+::selection{background:var(--brand);color:#fff;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+.wrap{width:min(94%,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#f2704f);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 14px rgba(212,57,42,.35);
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;align-items:center;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+.nav a.active{color:var(--brand-dark);font-weight:700;}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.9rem;font-weight:600;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#2b1412 0%,#8e2b1e 48%,#d4392a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.6rem;position:relative;z-index:2;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;}
+.hero h1 span{color:#ffd9d2;}
+.kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em;
+}
+.hero p{color:#ffe7e3;font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.btn{
+  border:0;border-radius:12px;padding:.75rem 1.4rem;font-size:.96rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  margin-top:1.8rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem;
+}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff;}
+.hero-stats span{font-size:.82rem;color:#ffd2cb;}
+
+/* section basics */
+section{padding:3.4rem 0;}
+.section-head{max-width:62ch;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  color:var(--brand);font-weight:800;letter-spacing:.12em;font-size:.78rem;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+
+/* intro / about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.about-copy p{color:var(--ink-soft);}
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1rem 0 0;list-style:none;}
+.pill-list li{
+  background:var(--accent-soft);color:#13614f;font-size:.84rem;font-weight:600;
+  padding:.3rem .8rem;border-radius:999px;
+}
+
+/* module cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c4bd;}
+.card .num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+}
+.card h3{margin:.1rem 0 0;font-size:1.06rem;}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .meta{margin-top:auto;font-size:.82rem;color:var(--accent);font-weight:700;}
+
+/* filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-soft);font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;margin-left:auto;
+}
+.search-box input{
+  border:0;outline:none;font-size:.9rem;width:11.5rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.35rem .95rem;
+  font-size:.85rem;font-weight:700;
+}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+.plan-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.plan{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.plan:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.plan.hidden{display:none;}
+.plan img{aspect-ratio:16/10;object-fit:cover;}
+.plan-body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.05em;
+  background:var(--brand-soft);color:var(--brand-dark);padding:.2rem .65rem;border-radius:6px;
+  align-self:flex-start;
+}
+.plan h3{margin:0;font-size:1.1rem;}
+.plan p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.plan-actions{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;
+  border-top:1px solid var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.84rem;
+  color:var(--ink-soft);font-weight:600;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;background:#fff;border-radius:var(--radius);border:1px solid var(--line);}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#fbfcfe;font-size:.85rem;color:var(--ink-soft);letter-spacing:.03em;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#fffdfc;}
+
+/* highlights */
+.hl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.hl{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem;display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center;
+  transition:box-shadow .2s,transform .2s;
+}
+.hl:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.hl img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;}
+.hl h3{margin:0 0 .4rem;font-size:1.08rem;}
+.hl p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.qa summary{
+  list-style:none;padding:1rem 1.2rem;font-weight:700;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .18s;
+}
+.qa summary::-webkit-details-marker{display:none;}
+.qa summary:hover{background:#fbfcfe;}
+.qa summary::after{
+  content:"+";font-size:1.25rem;font-weight:600;color:var(--brand);
+  transition:transform .2s;
+}
+.qa[open] summary::after{transform:rotate(45deg);}
+.qa .answer{padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* cta band */
+.band{
+  background:linear-gradient(115deg,#166a56,#0f4f42);color:#fff;border-radius:20px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.75rem);}
+.band p{margin:0;color:#cdeee4;}
+.band-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end;}
+.band .btn-primary{background:#fff;color:#0f4f42;}
+.band .btn-ghost{border-color:rgba(255,255,255,.5);}
+
+/* footer */
+.site-footer{background:#16202b;color:#c3cdd9;padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer p{font-size:.9rem;line-height:1.85;margin:0;color:#93a1b1;}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.footer-links a{font-size:.9rem;color:#b6c2cf;transition:color .18s;}
+.footer-links a:hover{color:#ff8f7d;}
+.footer-bottom{
+  border-top:1px solid #253241;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;
+  font-size:.82rem;color:#7d8b9b;
+}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem;}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2530;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(212,57,42,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:150;transform:translateY(10px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .plan-list{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .hero p{max-width:none;}
+  .band{grid-template-columns:1fr;}
+  .band-actions{justify-content:flex-start;}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem;gap:.2rem;
+    display:none;box-shadow:0 14px 28px rgba(29,37,48,.1);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .menu-btn{display:inline-block;}
+  .header-inner{position:relative;}
+  .about-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:1fr;}
+  .plan-list{grid-template-columns:1fr;}
+  .hl-grid{grid-template-columns:1fr;}
+  .hl{grid-template-columns:88px 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .band{padding:1.8rem;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .hl{grid-template-columns:1fr;}
+  .hl img{aspect-ratio:16/9;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">赤</span>
+      赤兔系列生操
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#about" class="active">体系介绍</a>
+      <a href="#modules">四大模块</a>
+      <a href="#plans">训练课程</a>
+      <a href="#schedule">周期安排</a>
+      <a href="#highlights">动作解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="赤兔系列生操主视觉">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">赤兔系列生操 · 活力操练体系</span>
+        <h1>赤兔系列生操：<span>把每一分钟练成看得见的进步</span></h1>
+        <p>赤兔系列生操是一套面向零基础人群的完整操练方案，从热身唤醒到力量塑形，从协调训练到放松收操，四十八节课程按阶段循序推进。动作拆解、节奏提示、呼吸配合一应俱全，客厅铺一张垫子即可开始。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyShare">复制本页链接</button>
+          <a class="btn btn-ghost" href="#plans">查看训练课程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48 节</strong><span>系统课程编排</span></div>
+          <div><strong>15 分钟</strong><span>单次起步时长</span></div>
+          <div><strong>4 阶段</strong><span>由浅入深进阶</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80" alt="赤兔系列生操课程中教练演示基础热身动作的场景" loading="eager" width="1200" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy">
+          <span class="eyebrow">About · 体系介绍</span>
+          <h2>赤兔系列生操，为每天坚持的人设计</h2>
+          <p>赤兔系列生操的编排逻辑来自三个朴素的观察：多数人不是不想动，而是不知道从哪里开始；不是动作难，而是没有节奏感；不是缺时间，而是缺少一套能长期执行的流程。于是我们把整套操练拆成热身唤醒、基础力量、节奏协调、收操放松四个模块，每个模块都有明确的动作目的与呼吸要点。</p>
+          <p>赤兔系列生操不追求极限强度，而是强调动作质量与连续性。课程中的每一个动作都标有节拍数与呼吸方向，跟着提示做，动作幅度会自然到位。我们建议从十五分钟起步，一周三到四次，坚持四周后即可进入第二阶段。赤兔系列生操的课堂反馈显示，规律练习后腰背僵硬、久坐疲劳和注意力涣散问题获得明显改善。</p>
+          <ul class="pill-list">
+            <li>零基础友好</li>
+            <li>无需器械</li>
+            <li>节拍引导</li>
+            <li>居家可行</li>
+            <li>循序渐进</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="赤兔系列生操学员在家中垫子上完成收操放松动作" loading="lazy" width="900" height="700">
+      </div>
+    </div>
+  </section>
+
+  <section id="modules">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Modules · 四大模块</span>
+        <h2>四个模块，构成一次完整的赤兔系列生操</h2>
+        <p>一次标准赤兔系列生操时长约三十分钟，按顺序依次进入四个模块。每个模块时长可自由缩放，但顺序不建议打乱，因为后一个模块的效果依赖前一个模块的铺垫。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>热身唤醒</h3>
+          <p>从颈部、肩胛到髋关节依次激活，配合鼻吸口呼的呼吸节律，让身体在关节活动度打开之后进入训练状态。</p>
+          <span class="meta">建议 5 分钟</span>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>基础力量</h3>
+          <p>以自重为核心的支撑、蹲起与推撑组合，强调核心收紧与下肢稳定的协同，动作停留时保持均匀吐气。</p>
+          <span class="meta">建议 10 分钟</span>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>节奏协调</h3>
+          <p>赤兔系列生操最具特色的模块，用节拍串起交叉摆臂、侧向跨步与小跳组合，训练四肢与呼吸的同步能力。</p>
+          <span class="meta">建议 10 分钟</span>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>收操放松</h3>
+          <p>静态伸展配合长呼气，逐段释放肩背、腰髋与小腿的紧张感，让心率平稳回落，练完不疲塌反而更清爽。</p>
+          <span class="meta">建议 5 分钟</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Plans · 训练课程</span>
+        <h2>按目标挑选你的赤兔系列生操课程</h2>
+        <p>课程按目标人群与时长分类。你可以用下方标签筛选，也可以直接搜索课程名称或动作关键词，结果会即时更新。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="课程标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-tag="入门" aria-pressed="false">入门</button>
+        <button class="chip" data-tag="力量" aria-pressed="false">力量</button>
+        <button class="chip" data-tag="协调" aria-pressed="false">协调</button>
+        <button class="chip" data-tag="放松" aria-pressed="false">放松</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索课程或动作" aria-label="搜索课程或动作">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 6 门课程。</p>
+
+      <div class="plan-list" id="planList">
+
+        <article class="plan" data-tag="入门" data-keywords="晨间元气启程 热身 唤醒 十五分钟 零基础">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="赤兔系列生操入门课程晨间元气启程中的站立热身动作" loading="lazy" width="800" height="500">
+          <div class="plan-body">
+            <span class="tag">入门</span>
+            <h3>晨间元气启程</h3>
+            <p>十五分钟唤醒型赤兔系列生操，以站立位热身与轻度节奏走步为主，适合清晨起床后或午休后快速进入状态。</p>
+            <div class="plan-actions">
+              <button class="icon-btn like" type="button" aria-label="为晨间元气启程点赞">♡ <span class="likes">128</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏晨间元气启程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-tag="力量" data-keywords="核心稳态支撑 核心 力量 支撑 自重">
+          <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80" alt="赤兔系列生操核心稳态支撑课程中的前臂支撑动作示范" loading="lazy" width="800" height="500">
+          <div class="plan-body">
+            <span class="tag">力量</span>
+            <h3>核心稳态支撑</h3>
+            <p>以平板支撑、侧支撑与臀桥交替推进，着重训练核心在动静切换中的稳定输出，适合久坐后腰背乏力人群。</p>
+            <div class="plan-actions">
+              <button class="icon-btn like" type="button" aria-label="为核心稳态支撑点赞">♡ <span class="likes">203</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏核心稳态支撑">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-tag="协调" data-keywords="节拍交叉步 节拍 协调 交叉步 韵律">
+          <img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?auto=format&fit=crop&w=800&q=80" alt="赤兔系列生操节拍交叉步课程中跟随节奏完成的交叉摆臂动作" loading="lazy" width="800" height="500">
+          <div class="plan-body">
+            <span class="tag">协调</span>
+            <h3>节拍交叉步</h3>
+            <p>赤兔系列生操的招牌协调课，用四拍一组的口令串起交叉摆臂与侧向跨步，让手脚与呼吸逐步对齐。</p>
+            <div class="plan-actions">
+              <button class="icon-btn like" type="button" aria-label="为节拍交叉步点赞">♡ <span class="likes">341</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏节拍交叉步">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-tag="放松" data-keywords="肩背舒缓伸展 放松 伸展 肩背 收操">
+          <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=800&q=80" alt="赤兔系列生操肩背舒缓伸展课程中坐姿侧向拉伸动作" loading="lazy" width="800" height="500">
+          <div class="plan-body">
+            <span class="tag">放松</span>
+            <h3>肩背舒缓伸展</h3>
+            <p>专注肩颈与上背的静态伸展课程，每个动作停留六个呼吸，可单独在晚间进行，也可作为完整操练的收操段落。</p>
+            <div class="plan-actions">
+              <button class="icon-btn like" type="button" aria-label="为肩背舒缓伸展点赞">♡ <span class="likes">176</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏肩背舒缓伸展">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-tag="力量" data-keywords="下肢蹲起循环 下肢 蹲起 腿部 循环">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=80" alt="赤兔系列生操下肢蹲起循环课程中的徒手深蹲动作" loading="lazy" width="800" height="500">
+          <div class="plan-body">
+            <span class="tag">力量</span>
+            <h3>下肢蹲起循环</h3>
+            <p>箱式深蹲、分腿蹲与提踵三动作循环，配合呼吸节奏完成，训练大腿与臀部的发力感与落地缓冲控制。</p>
+            <div class="plan-actions">
+              <button class="icon-btn like" type="button" aria-label="为下肢蹲起循环点赞">♡ <span class="likes">98</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏下肢蹲起循环">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-tag="入门" data-keywords="入门动作拆解课 拆解 讲解 零基础 学习">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=80" alt="赤兔系列生操入门动作拆解课中教练逐帧讲解动作要领" loading="lazy" width="800" height="500">
+          <div class="plan-body">
+            <span class="tag">入门</span>
+            <h3>入门动作拆解课</h3>
+            <p>把赤兔系列生操前九节的动作逐个拆开讲，慢速示范每个发力点与易错处，是第一次接触生操时最推荐先看的课。</p>
+            <div class="plan-actions">
+              <button class="icon-btn like" type="button" aria-label="为入门动作拆解课点赞">♡ <span class="likes">412</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏入门动作拆解课">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配到相关课程，试试换一个关键词，例如“热身”“核心”或“节拍”。</p>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Schedule · 周期安排</span>
+        <h2>四周进阶示例：赤兔系列生操的周节奏</h2>
+        <p>下表给出一套四周的示例安排，标注了每周重点、建议频率与单次时长。实际执行中，周末可以安排一次完整流程的赤兔系列生操，工作日只做其中两个模块。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">周次</th>
+              <th scope="col">阶段目标</th>
+              <th scope="col">建议组合</th>
+              <th scope="col">频率</th>
+              <th scope="col">单次时长</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>第一周</td>
+              <td>建立动作记忆</td>
+              <td>入门动作拆解课 + 晨间元气启程</td>
+              <td>每周 3 次</td>
+              <td>约 15 分钟</td>
+            </tr>
+            <tr>
+              <td>第二周</td>
+              <td>核心与下肢启动</td>
+              <td>热身唤醒 + 核心稳态支撑</td>
+              <td>每周 3—4 次</td>
+              <td>约 22 分钟</td>
+            </tr>
+            <tr>
+              <td>第三周</td>
+              <td>加入节奏协调</td>
+              <td>节拍交叉步 + 收操放松</td>
+              <td>每周 4 次</td>
+              <td>约 28 分钟</td>
+            </tr>
+            <tr>
+              <td>第四周</td>
+              <td>完整流程熟练</td>
+              <td>四模块完整赤兔系列生操</td>
+              <td>每周 4—5 次</td>
+              <td>约 30 分钟</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Highlights · 动作解析</span>
+        <h2>四个动作要点，读懂赤兔系列生操的关键细节</h2>
+        <p>动作做得对不对，往往体现在几个不起眼的细节上。下面四处解析来自课程中反复纠正的高频问题。</p>
+      </div>
+      <div class="hl-grid">
+        <article class="hl">
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=400&q=80" alt="赤兔系列生操呼吸节奏要点：站立位鼻吸口呼示范" loading="lazy" width="400" height="400">
+          <div>
+            <h3>呼吸先定节奏</h3>
+            <p>赤兔系列生操的动作都是按呼吸分配的：发力与支撑时缓慢吐气，还原与转换时鼻吸。呼吸一乱，动作幅度和稳定度都会打折扣，所以宁可放慢，也不要憋气抢拍。</p>
+          </div>
+        </article>
+        <article class="hl">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=400&q=80" alt="赤兔系列生操重心控制要点：蹲起时膝盖对准脚尖方向" loading="lazy" width="400" height="400">
+          <div>
+            <h3>重心落在脚掌中前部</h3>
+            <p>蹲起类动作里，重心压在脚跟会让上身过度前倾，压在前脚掌又容易失去平衡。正确做法是脚掌三点均匀受力，膝盖跟随脚尖方向，下蹲时臀部先向后送。</p>
+          </div>
+        </article>
+        <article class="hl">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=400&q=80" alt="赤兔系列生操肩胛展开要点：手臂上举时远离开耳位置" loading="lazy" width="400" height="400">
+          <div>
+            <h3>肩胛下沉再展开</h3>
+            <p>上肢动作开始前先做一次肩胛下沉，让颈部放松，再让手臂远离开耳位置向上。很多练习者肩颈发紧，原因就是肩胛长期上提，动作越大反而越累。</p>
+          </div>
+        </article>
+        <article class="hl">
+          <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=400&q=80" alt="赤兔系列生操收操放松要点：侧向伸展配合长呼气" loading="lazy" width="400" height="400">
+          <div>
+            <h3>收操比热身更值得耐心</h3>
+            <p>赤兔系列生操每次结束都留出五分钟收操。伸展时不要弹震，配合长呼气停留在有轻微牵拉感的位置，六个呼吸之后再换边，第二天身体的轻松感会明显不同。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ · 常见问题</span>
+        <h2>关于赤兔系列生操，初学者最想知道的六件事</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>赤兔系列生操适合完全没有运动基础的人吗？</summary>
+          <div class="answer">适合。赤兔系列生操的第一阶段就是为新手准备的，动作以站立位热身与慢速节奏走步为主，不涉及跳跃与负重。只要按课程提示放慢速度、把呼吸跟上，第一周就能感到身体变轻。</div>
+        </details>
+        <details class="qa">
+          <summary>练习赤兔系列生操需要准备器械或大空间吗？</summary>
+          <div class="answer">不需要额外器械，一张防滑垫与大约两平方米的空地就够。若地板较硬，加一张稍厚的垫子保护膝肘即可。课程中的支撑动作可以改为手抬高支撑，降低难度。</div>
+        </details>
+        <details class="qa">
+          <summary>一次赤兔系列生操要做多久才有效果？</summary>
+          <div class="answer">起步阶段十五分钟即可，重点在于连续与稳定。四周之后可以扩展到完整的三十分钟流程。赤兔系列生操强调的是积累，而不是某一次练到力竭。</div>
+        </details>
+        <details class="qa">
+          <summary>膝盖不舒服，还能做赤兔系列生操吗？</summary>
+          <div class="answer">可以先避开深蹲与小跳，只保留热身唤醒与收操放松两个模块，并适当提高动作支撑点。如果练习中出现明显不适，应立即停止并咨询专业人士。</div>
+        </details>
+        <details class="qa">
+          <summary>赤兔系列生操的节拍协调模块总是手脚不协调怎么办？</summary>
+          <div class="answer">这是正常过程。建议先只做下肢动作熟悉节奏，加入手臂时减半速度，把四拍拆成八拍完成。连续练习五到六次后，四肢与呼吸的同步感通常会自然出现。</div>
+        </details>
+        <details class="qa">
+          <summary>练完赤兔系列生操后肌肉酸胀，第二天还要继续吗？</summary>
+          <div class="answer">轻度酸胀属于常见反应，第二天可以改为放松类课程，让身体在低强度中恢复。若酸胀影响日常行走或持续多日，应降低强度、延长间隔，并注意补充水分与休息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="开始练习">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>今天就铺开垫子，开始第一段赤兔系列生操</h2>
+          <p>从“晨间元气启程”开始，十五分钟完成一轮完整流程。坚持四周，你会发现自己对身体的掌控变得更清楚，久坐之后的紧绷也更容易缓解。</p>
+        </div>
+        <div class="band-actions">
+          <button class="btn btn-primary" id="shareTip">分享给朋友</button>
+          <a class="btn btn-ghost" href="#plans">返回课程列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">赤</span>赤兔系列生操</div>
+        <p>赤兔系列生操教研中心致力于把系统、易行、可长期坚持的操练方法带给普通练习者。四大模块、四十八节课程，覆盖热身唤醒到收操放松的完整流程。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">体系介绍</a></li>
+          <li><a href="#modules">四大模块</a></li>
+          <li><a href="#plans">训练课程</a></li>
+          <li><a href="#schedule">周期安排</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>课程分类</h4>
+        <ul class="footer-links">
+          <li><a href="#plans">入门动作拆解</a></li>
+          <li><a href="#plans">核心稳态支撑</a></li>
+          <li><a href="#plans">节拍交叉步</a></li>
+          <li><a href="#plans">肩背舒缓伸展</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">练习前需要知道的事</a></li>
+          <li><a href="#highlights">动作要点解析</a></li>
+          <li><a href="#schedule">四周进阶示例</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 赤兔系列生操教研中心 · 内容仅供操练参考</span>
+      <span>练习请量力而行，如有不适请及时停止</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "赤兔系列生操",
+  "alternateName": "赤兔系列生操教研中心",
+  "url": "https://www.chitu-shengcao.example/",
+  "description": "赤兔系列生操是一套面向大众的活力操练体系，包含热身唤醒、基础力量、节奏协调与收操放松四大模块，提供动作讲解、训练课程与周期安排。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "赤兔系列生操教研中心"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "赤兔系列生操适合完全没有运动基础的人吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "适合。赤兔系列生操的第一阶段以站立位热身与慢速节奏走步为主，不涉及跳跃与负重，新手按呼吸提示即可完成。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "练习赤兔系列生操需要准备器械或大空间吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要器械，一张防滑垫与约两平方米空地即可完成赤兔系列生操的全部课程。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一次赤兔系列生操要做多久才有效果？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "起步阶段每次十五分钟，坚持四周后可扩展到完整三十分钟流程，重点在于连续与稳定。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，快去分享吧'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyShare').addEventListener('click', copyLink);
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给朋友，一起练赤兔系列生操');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.likes');
+      var active = btn.classList.toggle('liked');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = active ? (val + 1) : (val - 1);
+      btn.firstChild.nodeValue = active ? '♥ ' : '♡ ';
+      showToast(active ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('saved');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '课程已收藏，稍后可在个人列表查看' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var plans = Array.prototype.slice.call(document.querySelectorAll('.plan'));
+  var input = document.getElementById('searchInput');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    plans.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var okTag = (currentTag === 'all') || (tag === currentTag);
+      var okKw = !kw || keys.toLowerCase().indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    note.textContent = '当前显示 ' + shown + ' 门课程' + (kw ? '（搜索：“' + input.value.trim() + '”）' : '') + '。';
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!(input.value || '').trim()){ showToast('请输入课程名称或动作关键词'); }
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    syncActive();
+  }, { passive: true });
+  syncActive();
+})();
+</script>
+</body>
+  </html>
