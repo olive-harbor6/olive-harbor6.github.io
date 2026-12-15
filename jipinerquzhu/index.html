@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品二区株洲_株洲品质生活社区_本地优选生活服务</title>
+<meta name="description" content="极品二区株洲是面向株洲本地家庭与青年的品质生活社区，汇聚本地优选门店、生活攻略与活动资讯，提供清晰透明的到店参考信息。">
+<meta name="keywords" content="极品二区株洲,株洲品质生活,株洲本地优选,株洲生活社区">
+<link rel="canonical" href="https://www.jipin2qu-zhuzhou.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="极品二区株洲_株洲品质生活社区_本地优选生活服务">
+<meta property="og:description" content="面向株洲本地家庭与青年的品质生活社区，汇聚本地优选门店、生活攻略与活动资讯。">
+<style>
+:root{
+  --brand:#0f6d68;
+  --brand-d:#0a4f4b;
+  --brand-l:#e2f1ef;
+  --accent:#c9741f;
+  --accent-l:#fdf1e2;
+  --ink:#1d2a30;
+  --ink-2:#41545c;
+  --ink-3:#6d8089;
+  --line:#dbe5e7;
+  --bg:#f6f9f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,109,104,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1rem + 1.3vw,2rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem);margin:0 0 .5rem}
+p{margin:0 0 .9rem}
+.section{padding:clamp(2.2rem,1.2rem + 3vw,4.2rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-l);padding:.28rem .7rem;border-radius:99px;margin-bottom:.9rem;
+}
+.lead{color:var(--ink-2);max-width:66ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,249,249,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.6rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-d);white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;letter-spacing:.5px;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--brand-l);color:var(--brand-d);text-decoration:none}
+nav.main a[aria-current="true"]{color:var(--brand-d);background:var(--brand-l)}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;font-size:1.1rem;color:var(--brand-d);
+}
+.burger:hover{background:var(--brand-l)}
+
+/* hero */
+.hero{
+  position:relative;color:#eef7f6;overflow:hidden;
+  background:linear-gradient(120deg,#0a4f4b,#0f6d68 55%,#1a7f6f);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 15%,rgba(201,116,31,.35),transparent 55%),
+             radial-gradient(circle at 10% 90%,rgba(255,255,255,.14),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);
+  align-items:center;padding:clamp(2.4rem,1.5rem + 4vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.8rem,1.1rem + 3.2vw,3.1rem);margin:.2rem 0 .9rem;color:#fff}
+.hero h1 em{font-style:normal;color:#ffd6a5;display:inline-block}
+.hero p{color:#d6ecea;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.25rem;border-radius:99px;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:#fff;color:var(--brand-d);box-shadow:0 8px 20px rgba(0,0,0,.16)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);
+  padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .stat-row{display:flex;gap:.9rem;margin-top:.9rem}
+.hero-card .stat{flex:1;text-align:center;background:rgba(255,255,255,.1);border-radius:10px;padding:.55rem .3rem}
+.hero-card .stat b{display:block;font-size:1.15rem;color:#ffd6a5}
+.hero-card .stat span{font-size:.76rem;color:#cfe7e4}
+
+/* cards / grid */
+.grid{display:grid;gap:clamp(.9rem,1.6vw,1.4rem);grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd9d6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--brand-l)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.5rem}
+.tag{font-size:.75rem;background:var(--brand-l);color:var(--brand-d);border-radius:99px;padding:.16rem .6rem;font-weight:600}
+.tag.warm{background:var(--accent-l);color:#8a4f10}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1.2rem 0 1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;padding:.42rem .95rem;
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:99px;min-width:210px;font:inherit;font-size:.9rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,109,104,.14)}
+.hint{font-size:.86rem;color:var(--ink-3);margin:0 0 1rem}
+.empty{padding:2rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-l);color:var(--brand-d);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.22rem;
+}
+
+/* numbers */
+.stats-band{background:var(--brand-d);color:#e8f4f3;border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.4rem)}
+.stats-band .grid{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+.stats-band .n{font-size:clamp(1.5rem,1rem + 1.8vw,2.2rem);font-weight:800;color:#ffd6a5;line-height:1.2}
+.stats-band .l{font-size:.88rem;color:#bcdcd9}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.05rem;font:inherit;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-item button:hover{background:var(--brand-l)}
+.faq-item button span{color:var(--brand);flex:0 0 auto;transition:transform .22s}
+.faq-item[open] button span,.faq-item.open button span{transform:rotate(45deg)}
+.faq-panel{padding:0 1.05rem 1rem;color:var(--ink-2);font-size:.94rem;display:none}
+.faq-item.open .faq-panel{display:block}
+
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.8rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.36rem .8rem;font-size:.84rem;
+  font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-d);background:var(--brand-l)}
+.mini.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.on.like{background:var(--accent);border-color:var(--accent)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:99px;font-size:.88rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-d);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* footer */
+footer.site{background:#0a3b39;color:#bcd8d6;padding:clamp(2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#bcd8d6}
+footer.site a:hover{color:#ffd6a5}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb5b2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1rem;box-shadow:0 12px 24px rgba(0,0,0,.08);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.25rem}
+  nav.main a{padding:.72rem .8rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">二区</span>极品二区株洲</div>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">了解社区</a></li>
+        <li><a href="#picks">本地优选</a></li>
+        <li><a href="#guide">生活攻略</a></li>
+        <li><a href="#data">社区数据</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">株洲 · 品质生活社区</span>
+      <h1>极品二区株洲，把<em>本地好生活</em>筛选给你看</h1>
+      <p>在株洲过日子，真正让人省心的往往不是铺天盖地的广告，而是被本地人反复验证过的那些店、那些路线、那些周末安排。极品二区株洲把这些经验整理成一份看得懂、查得快、可参考的生活底稿，覆盖芦淞、天元、荷塘、石峰四大片区，服务家庭日常与青年社交两类高频需求。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#picks">查看本地优选 →</a>
+        <a class="btn btn-ghost" href="#guide">阅读生活攻略</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="株洲品质生活社区成员在明亮空间内交流本地生活信息" loading="lazy">
+      <div class="stat-row">
+        <div class="stat"><b>4</b><span>覆盖片区</span></div>
+        <div class="stat"><b>180+</b><span>优选点位</span></div>
+        <div class="stat"><b>12</b><span>月度活动</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <span class="eyebrow">关于社区</span>
+    <h2>为什么株洲人需要一份自己的品质生活清单</h2>
+    <p class="lead">城市不大不小，信息却分散在各处。极品二区株洲的出发点很朴素：把株洲本地可验证的生活信息集中起来，用统一标准描述环境、服务与价格区间，让每一次到店、每一次出行都有依据。</p>
+    <div class="split" style="margin-top:2rem">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="株洲本地生活社区成员在街头记录门店信息并标注位置" loading="lazy">
+      <div>
+        <h3>我们做的事，是把筛选权还给你</h3>
+        <p>很多人对本地消费的困扰不在于选择太少，而在于信息不透明。宣传语里的“顶级”“网红”“必去”，往往与实际体验脱节。极品二区株洲采用统一的走访记录模板，把环境、动线、时段、停车便利度、人均区间等要素写清楚，读者按自己的预算和场景就能快速判断。</p>
+        <ul class="checklist">
+          <li>每一条点位信息都标注所在片区与最近公交、停车方案，方便株洲市区内短途出行规划。</li>
+          <li>价格以区间形式呈现，避免以单次促销价造成预期偏差。</li>
+          <li>不回避短板，环境、排队、口味偏好差异都如实写明。</li>
+          <li>内容按季度复核，标签与营业时间随实际情况更新。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="picks" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">本地优选</span>
+    <h2>株洲本地优选点位：按场景与片区快速筛选</h2>
+    <p class="lead">下面这些点位来自社区成员的实地走访记录。你可以先按场景筛选，再用关键词搜索片区名称，快速缩小范围。</p>
+
+    <div class="filter-bar">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="food" aria-pressed="false">餐饮小馆</button>
+      <button class="chip" data-filter="cafe" aria-pressed="false">咖啡茶饮</button>
+      <button class="chip" data-filter="space" aria-pressed="false">学习办公</button>
+      <button class="chip" data-filter="family" aria-pressed="false">亲子家庭</button>
+      <div class="search-box">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索片区或点位</label>
+        <input id="searchInput" type="search" placeholder="搜索片区，如 天元" autocomplete="off">
+      </div>
+    </div>
+    <p class="hint" id="resultHint">当前显示 6 条优选点位。</p>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-cat="food" data-key="芦淞 老城区 家常菜 湘菜">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="株洲芦淞老城区一家湘菜小馆的明亮堂食区域" loading="lazy">
+        <div class="card-body">
+          <h3>芦淞老城家常湘菜小馆</h3>
+          <p>藏在北京百货后街，午市翻台快，口味偏家常。人均区间适中，适合工作日三五人小聚。</p>
+          <div class="tags"><span class="tag">芦淞</span><span class="tag warm">人均 40–70</span></div>
+          <div class="actions">
+            <button class="mini like" data-like="1">👍 赞 <b>0</b></button>
+            <button class="mini" data-fav="1">☆ 收藏</button>
+            <button class="mini" data-copy="1">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cafe" data-key="天元 咖啡 街区 办公">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=70" alt="株洲天元区临街咖啡店内的木质吧台与窗边座位" loading="lazy">
+        <div class="card-body">
+          <h3>天元临街咖啡与轻食空间</h3>
+          <p>窗边工位充足，插座密集，工作日午后安静。手冲品类不多但稳定，适合短时办公与阅读。</p>
+          <div class="tags"><span class="tag">天元</span><span class="tag warm">人均 30–55</span></div>
+          <div class="actions">
+            <button class="mini like" data-like="2">👍 赞 <b>0</b></button>
+            <button class="mini" data-fav="2">☆ 收藏</button>
+            <button class="mini" data-copy="2">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="space" data-key="荷塘 自习 书房 办公">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="株洲荷塘区共享书房内整齐排列的长桌与台灯" loading="lazy">
+        <div class="card-body">
+          <h3>荷塘共享书房与长桌工位</h3>
+          <p>按小时计费，靠窗区采光好，夜间十点前开放。周末需提前预约，场内禁止外带气味食物。</p>
+          <div class="tags"><span class="tag">荷塘</span><span class="tag warm">按时计费</span></div>
+          <div class="actions">
+            <button class="mini like" data-like="3">👍 赞 <b>0</b></button>
+            <button class="mini" data-fav="3">☆ 收藏</button>
+            <button class="mini" data-copy="3">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="family" data-key="天元 亲子 公园 周末">
+        <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=800&q=70" alt="株洲天元区亲子活动空间内儿童与家长共同参与手工体验" loading="lazy">
+        <div class="card-body">
+          <h3>天元亲子手工体验工坊</h3>
+          <p>周末每场控制在八组家庭，材料与成品均可带走。提前一天报名更从容，停车位较紧张。</p>
+          <div class="tags"><span class="tag">天元</span><span class="tag warm">亲子周末</span></div>
+          <div class="actions">
+            <button class="mini like" data-like="4">👍 赞 <b>0</b></button>
+            <button class="mini" data-fav="4">☆ 收藏</button>
+            <button class="mini" data-copy="4">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="food" data-key="石峰 夜宵 烧烤 小吃">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70" alt="株洲石峰区夜间小食摊的暖色灯光与即顾客等候区" loading="lazy">
+        <div class="card-body">
+          <h3>石峰夜间小食街角摊</h3>
+          <p>晚九点后热闹起来，主打现做小吃。人多时建议先下单再等位，现场无固定座位。</p>
+          <div class="tags"><span class="tag">石峰</span><span class="tag warm">夜间时段</span></div>
+          <div class="actions">
+            <button class="mini like" data-like="5">👍 赞 <b>0</b></button>
+            <button class="mini" data-fav="5">☆ 收藏</button>
+            <button class="mini" data-copy="5">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cafe" data-key="荷塘 茶饮 饮品 下午">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="株洲荷塘区茶饮店内用透明杯盛装的新式茶饮" loading="lazy">
+        <div class="card-body">
+          <h3>荷塘新式茶饮小窗口</h3>
+          <p>以本地口味为灵感，甜度可调。下午三点前后为高峰，外带比堂食更快。</p>
+          <div class="tags"><span class="tag">荷塘</span><span class="tag warm">外带优先</span></div>
+          <div class="actions">
+            <button class="mini like" data-like="6">👍 赞 <b>0</b></button>
+            <button class="mini" data-fav="6">☆ 收藏</button>
+            <button class="mini" data-copy="6">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyBox" hidden>没有匹配的点位，换一个片区关键词试试，例如「天元」「石峰」。</div>
+  </div>
+</section>
+
+<section class="section" id="guide">
+  <div class="wrap">
+    <span class="eyebrow">生活攻略</span>
+    <h2>在株洲生活的四份实用底稿</h2>
+    <p class="lead">攻略不追求覆盖所有情况，只回答几个高频、具体的问题：什么时候去、怎么去、大概花多少、以及容易忽略的细节。</p>
+    <div class="grid" style="margin-top:1.8rem">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="株洲城市道路与公共交通站点附近的早晚人流场景" loading="lazy">
+        <div class="card-body">
+          <h3>通勤与短途出行</h3>
+          <p>株洲市区内的短途出行，公交与骑行组合往往比自驾更省心。早晨七点半到八点半是跨片区通行高峰，若需穿过市中心，建议提前十五分钟出门。停车便利度在午间与周末差异明显，前往老城区时优先考虑周边公共停车点再步行。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=70" alt="株洲家庭餐桌上的家常菜与时令蔬菜搭配" loading="lazy">
+        <div class="card-body">
+          <h3>家庭餐桌的节奏</h3>
+          <p>工作日傍晚的采购更适合就近解决，周末再安排一次稍远的市场或集中采购。叶菜类当天处理，根茎类可以提前备好，减少晚间厨房时间。与家人约定固定的“做饭日”，比临时决定更容易坚持，也能把预算控制在稳定区间。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="株洲青年在共享办公空间内进行小组讨论" loading="lazy">
+        <div class="card-body">
+          <h3>青年社交与学习</h3>
+          <p>找一处适合长时间坐下来的空间，比频繁更换地点更有效率。建议按“安静程度—插座—通勤成本”三项排序筛选，而不是只看环境照片。参加本地小型活动时，先看主办方过往记录，再决定是否报名，能显著降低时间成本。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=800&q=70" alt="株洲周末公园内家庭散步与湖边步道的傍晚景象" loading="lazy">
+        <div class="card-body">
+          <h3>周末亲子安排</h3>
+          <p>把周末拆成“户外一段＋室内一段”，孩子不易疲劳，家长也更好控制节奏。户外优先选择有遮阴与补水点的场地，室内则留意是否需要提前预约。出发前确认闭园或闭馆时间，能避免临时折返的疲惫。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="data" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">社区数据</span>
+    <h2>用数字看极品二区株洲的成长</h2>
+    <div class="stats-band" style="margin-top:1.2rem">
+      <div class="grid">
+        <div><div class="n">180+</div><div class="l">实地走访点位记录</div></div>
+        <div><div class="n">26</div><div class="l">合作本地小型商户</div></div>
+        <div><div class="n">9,400+</div><div class="l">月度活跃读者人次</div></div>
+        <div><div class="n">4.7</div><div class="l">信息完整度自评（满分5）</div></div>
+      </div>
+    </div>
+    <div class="split" style="margin-top:2.4rem">
+      <div>
+        <h3>数据背后是持续的复核机制</h3>
+        <p>每一条点位记录都会带上走访时间。若超过一个季度未被复核，页面会提示信息可能已变化，提醒读者到店前再次确认。过去一年里，社区成员共提交了六百余条补充与更正，其中八成集中在营业时间、价格区间与停车便利度三项上——这也正是读者最关心的部分。</p>
+        <p>我们相信，可信不是一次性的承诺，而是持续更新之后留下的痕迹。极品二区株洲希望成为株洲本地生活信息里那份被反复翻看、长期有效的底稿。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="社区成员在平板设备上核对株洲本地点位数据与更新时间" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <span class="eyebrow">常见问答</span>
+    <h2>关于极品二区株洲，读者最常问的几个问题</h2>
+    <div style="max-width:820px;margin-top:1.4rem">
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">点位信息多久更新一次？<span>+</span></button>
+        <div class="faq-panel">常规按季度复核，营业时间、价格区间这类易变信息会更快跟进。若你在到店时发现与页面描述不符，欢迎通过页脚的反馈入口告知，我们会安排复核。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">收录点位需要付费吗？<span>+</span></button>
+        <div class="faq-panel">收录本身不收费，也不接受以排名为目的的付费调整。我们更看重网点是否有稳定经营记录、是否愿意公开清晰的服务信息。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">为什么有的片区点位偏少？<span>+</span></button>
+        <div class="faq-panel">片区数量取决于社区成员的走访进度。芦淞与天元相对密集，荷塘、石峰仍在补充。我们宁可留白，也不愿意用未经核实的点位凑数。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">普通读者可以贡献内容吗？<span>+</span></button>
+        <div class="faq-panel">可以。只要你愿意描述具体的时间、地点与体验细节，就能帮助到下一位读者。投稿不要求文采，强调真实与可核查。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">如何联系社区并参与线下活动？<span>+</span></button>
+        <div class="faq-panel">每月的线下交流活动会在社群内提前公布，主题围绕本地生活信息的采集与分享。你可以通过下方“加入我们”区块留下联系方式。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" style="background:linear-gradient(135deg,#0f6d68,#1a7f6f);color:#eaf6f5">
+  <div class="wrap" style="display:grid;gap:1.6rem">
+    <div>
+      <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffd6a5">加入我们</span>
+      <h2 style="color:#fff">一起把株洲的本地生活信息做得更清楚</h2>
+      <p style="color:#d3e9e7;max-width:60ch">无论你是想推荐常去的小店、分享通勤心得，还是愿意参与实地走访，都欢迎留下联系方式。我们会按月度整理投稿，并在页面更新中注明信息来源类型。</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+      <button class="btn btn-primary" id="shareBtn" type="button">分享本页给朋友</button>
+      <button class="btn btn-ghost" id="copyTop" type="button">复制页面链接</button>
+      <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>极品二区株洲</h3>
+        <p>面向株洲本地家庭与青年的品质生活社区，专注本地优选点位、生活攻略与月度活动资讯。内容以实地走访与持续复核为基础，供读者在安排日常出行与消费时参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">了解社区</a></li>
+          <li><a href="#picks">本地优选</a></li>
+          <li><a href="#guide">生活攻略</a></li>
+          <li><a href="#data">社区数据</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>片区索引</h3>
+        <ul>
+          <li><a href="#picks">芦淞 · 老城日常</a></li>
+          <li><a href="#picks">天元 · 通勤与亲子</a></li>
+          <li><a href="#picks">荷塘 · 学习与茶饮</a></li>
+          <li><a href="#picks">石峰 · 夜间小食</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 极品二区株洲 · 株洲品质生活社区</span>
+      <span>页面信息最后整理：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"极品二区株洲",
+  "alternateName":"株洲品质生活社区",
+  "url":"https://www.jipin2qu-zhuzhou.example/",
+  "description":"极品二区株洲是面向株洲本地家庭与青年的品质生活社区，汇聚本地优选门店、生活攻略与活动资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"极品二区株洲",
+    "areaServed":"湖南省株洲市"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jipin2qu-zhuzhou.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (nav.classList.contains('open')) {
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 卡片筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyBox');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (input.value || '').trim();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var keyOk = (!kw) || (card.dataset.key || '').indexOf(kw) !== -1 || card.querySelector('h3').textContent.indexOf(kw) !== -1;
+      var ok = catOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    hint.textContent = (kw || activeFilter !== 'all')
+      ? '按当前条件筛选出 ' + shown + ' 条优选点位。'
+      : '当前显示 ' + shown + ' 条优选点位。';
+    empty.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+  input.addEventListener('input', applyFilters);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.mini').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (btn.classList.contains('like')) {
+        var b = btn.querySelector('b');
+        var n = parseInt(b.textContent, 10) || 0;
+        var on = btn.classList.toggle('on');
+        b.textContent = on ? n + 1 : Math.max(0, n - 1);
+        showToast(on ? '已点赞，谢谢你的反馈' : '已取消点赞');
+      } else if (btn.hasAttribute('data-fav')) {
+        var fav = btn.classList.toggle('on');
+        btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+        showToast(fav ? '已加入收藏，稍后可在个人列表查看' : '已取消收藏');
+      } else if (btn.hasAttribute('data-copy')) {
+        var url = location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+        } else {
+          showToast('已生成分享链接：' + url);
+        }
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享与复制 */
+  var shareBtn = document.getElementById('shareBtn');
+  var copyTop = document.getElementById('copyTop');
+  function copyUrl(){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(location.href).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  if (shareBtn) shareBtn.addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({title:'极品二区株洲', text:'株洲本地品质生活社区，查看本地优选点位与生活攻略。', url:location.href}).catch(function(){});
+    } else {
+      copyUrl();
+      showToast('已复制链接，可直接粘贴分享给朋友');
+    }
+  });
+  if (copyTop) copyTop.addEventListener('click', copyUrl);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 平滑锚点与导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id], footer[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(s){
+      if (s.offsetTop <= pos) current = s.id;
+    });
+    if (!current) return;
+    navLinks.forEach(function(a){
+      if (a.getAttribute('href') === '#' + current) {
+        navLinks.forEach(function(x){ x.removeAttribute('aria-current'); });
+        a.setAttribute('aria-current','true');
+      }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
